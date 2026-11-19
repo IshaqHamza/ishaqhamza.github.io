@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/bundle/
+Gemfile.lock
+
+# LaTeX build files (the .tex and .pdf are kept; everything else is ignored)
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+*.xdv
+*.bcf
+*.run.xml

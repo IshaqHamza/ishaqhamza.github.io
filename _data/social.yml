@@ -1,0 +1,26 @@
+# ------------------------------------------------------------------
+#  ICON LINKS under the photo, in this order.
+#  icon: one of linkedin, scholar, researchgate, github, email
+#        (the icons themselves live in _includes/icons.html)
+# ------------------------------------------------------------------
+
+- name: LinkedIn
+  icon: linkedin
+  url: https://www.linkedin.com/in/ishaqhamza
+
+- name: Google Scholar
+  icon: scholar
+  url: https://scholar.google.com/citations?user=RCmlLGgAAAAJ&hl=en
+
+# TODO: confirm this ResearchGate profile URL
+- name: ResearchGate
+  icon: researchgate
+  url: https://www.researchgate.net/profile/Ishaq-Hamza
+
+- name: GitHub
+  icon: github
+  url: https://github.com/IshaqHamza
+
+- name: ihamza@purdue.edu
+  icon: email
+  url: mailto:ihamza@purdue.edu

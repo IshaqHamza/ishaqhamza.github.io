@@ -1,0 +1,18 @@
+# ------------------------------------------------------------------
+#  TEACHING (Teaching page)
+#
+#  Newest first. Every text field is Markdown.
+# ------------------------------------------------------------------
+
+- course: Advanced Convex Optimization
+  dates: Jan–Apr 2025
+  role: Teaching Assistant, Department of Electrical Engineering, Indian Institute of Science
+  details: >-
+    Instructor: Dr. Kunal N. Chaudhury
+    ([course webpage](https://sites.google.com/site/kunalnchaudhury/Teaching/aco-2025))
+  description: >-
+    A graduate course taken by PhD students, which I assisted during the third year of my
+    undergraduate studies. I conducted tutorials, answered students’ questions, and graded
+    assignments. The course covered rigorous convex analysis in extended-real settings and the
+    operator-theoretic treatment of optimization algorithms in both smooth and non-smooth
+    settings, using set-valued analysis for proximal algorithms.

@@ -1,0 +1,48 @@
+# ------------------------------------------------------------------
+#  Site settings. (Changes here need a restart of `jekyll serve` when
+#  previewing locally; GitHub picks them up on push as usual.)
+# ------------------------------------------------------------------
+
+title: Ishaq Hamza
+description: Ishaq Hamza, Operations Research PhD student at Purdue University working on reinforcement learning theory.
+url: https://ishaqhamza.github.io
+
+# CV tab. Each PDF is compiled from the .tex file of the same name in cv/,
+# so recompiling the .tex updates what the site shows.
+cv:
+  - id: academic
+    label: Academic CV
+    pdf: cv/Ishaq_Hamza_Academic_CV.pdf
+  - id: industry
+    label: Industry Résumé
+    pdf: cv/Ishaq_Hamza_Resume.pdf
+
+# ------------------------------------------------------------------
+#  Build settings (no need to touch)
+# ------------------------------------------------------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  smart_quotes: ["apos", "apos", "quot", "quot"]   # keep your own typography as typed
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - "*.tex"
+  - "*.aux"
+  - "*.log"
+  - "*.out"
+  - "*.fls"
+  - "*.fdb_latexmk"
+  - "*.synctex.gz"
+  - "*.toc"
+  - "*.nav"
+  - "*.snm"
+  - "*.vrb"
+  - "*.bbl"
+  - "*.blg"
+  - presentations/README.md

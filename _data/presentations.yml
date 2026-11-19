@@ -1,0 +1,21 @@
+# ------------------------------------------------------------------
+#  PRESENTATIONS (Publications page)
+#
+#  Newest first. While this list is empty the site shows "To be updated."
+#
+#  Slides workflow: keep each talk's Beamer source in its own folder, e.g.
+#      presentations/2026-12-mlxor/slides.tex
+#  Compiling it puts slides.pdf right next to it, and the "Slides" button
+#  below points at that PDF, so recompiling + pushing updates the site.
+#
+#  - title: Talk title
+#    event: Event / seminar name, City          # optional
+#    date: Dec 2026
+#    links:
+#      - label: Slides
+#        url: presentations/2026-12-mlxor/slides.pdf
+#      - label: Video                            # optional
+#        url: https://...
+# ------------------------------------------------------------------
+
+[]

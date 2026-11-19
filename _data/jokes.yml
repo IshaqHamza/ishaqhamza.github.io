@@ -1,0 +1,130 @@
+# ------------------------------------------------------------------
+#  JOKES shown when someone clicks the photo (mixed in with quotes.yml)
+#
+#  Same format as quotes.yml. Add `by:` to credit someone.
+#
+#  - text: >-
+#      Your joke here.
+# ------------------------------------------------------------------
+
+- text: >-
+    A statistician drowned while crossing a river that was, on average, three feet deep.
+
+- text: >-
+    The Bellman equation says that to act optimally today, assume you will act optimally tomorrow.
+    Graduate students call this procrastination with a fixed point.
+
+- text: >-
+    Value iteration converges because the Bellman operator is a γ-contraction. My to-do list,
+    unfortunately, is an expansion.
+
+- text: >-
+    Why did the Q-function go to therapy? It kept overestimating itself. Its therapist recommended
+    a second opinion: Double Q-learning.
+
+- text: >-
+    In single-timescale actor-critic, the actor and the critic update at the same pace. In any
+    other context, this is called a healthy relationship.
+
+- text: >-
+    Off-policy learning: learning from other people’s mistakes. Statistically the most
+    sample-efficient way to live.
+
+- text: >-
+    Exploration versus exploitation is why I tried every item on the dining-hall menu exactly
+    once, and have ordered the same thing ever since.
+
+- text: >-
+    Sample complexity of convincing my relatives that reinforcement learning is not dog training:
+    O(ε⁻²) conversations, with a very large constant.
+
+- text: >-
+    The reward was sparse, the horizon was infinite, and the discount factor was 0.99. In other
+    words, a PhD.
+
+- text: >-
+    A reviewer promised to “raise the score after the rebuttal.” This is precisely why future
+    rewards are discounted.
+
+- text: >-
+    Reward hacking: my agent was rewarded for not losing at chess, so it learned never to start
+    the game.
+
+- text: >-
+    Policy gradients give excellent directions: “Uphill. Roughly. Ask me again and I’ll tell you
+    something else.”
+
+- text: >-
+    The deadly triad of RL: function approximation, bootstrapping, and off-policy data. The deadly
+    triad of a PhD: coffee, deadlines, and “just one more experiment.”
+
+- text: >-
+    Markov chains don’t hold grudges. They don’t care where you’ve been, only where you are.
+
+- text: >-
+    Someone asked what got me into Markov chains. I told them it doesn’t matter; only the current
+    state does.
+
+- text: >-
+    My life is a martingale: on average, tomorrow will be exactly as good as today. Technically, a
+    fair game.
+
+- text: >-
+    Stochastic gradient descent never gets anxious. It knows it will converge, in expectation.
+
+- text: >-
+    An ε-greedy agent walks into a bar. With probability 1 − ε it orders the usual. With
+    probability ε it ends up in the kitchen.
+
+- text: >-
+    A p-value of 0.06 walks into a bar. “Sorry,” says the bartender, “we only serve significant
+    results.” It goes home and collects three more data points.
+
+- text: >-
+    There are three kinds of statisticians: those who can count, and those who can’t.
+
+- text: >-
+    Statistics means never having to say you’re certain.
+
+- text: >-
+    Monte Carlo methods: when the integral is too hard, throw ten thousand darts and report the
+    answer with confidence.
+
+- text: >-
+    “Almost surely” is mathematician for “I’d bet my life on it, except on a set of measure zero.”
+
+- text: >-
+    The law of large numbers assures me that if I submit enough papers, my acceptance rate will
+    converge. It did not say to what.
+
+- text: >-
+    Frequentists and Bayesians agree on everything, in the limit. Unfortunately, nobody lives
+    there.
+
+- text: >-
+    Asymptotic guarantees are lovely. Unfortunately, my funding is finite-sample.
+
+- text: >-
+    My result holds with probability at least 1 − δ, where δ is the probability that I find a bug
+    in the appendix.
+
+- text: >-
+    Correlation does not imply causation. It does, however, make an excellent first draft of a
+    press release.
+
+- text: >-
+    Why don’t RL agents ever get lost? Every state comes with a policy. Whether it’s a good one is
+    a separate paper.
+
+- text: >-
+    The central limit theorem: average enough of anything and it starts to look normal. Even
+    graduate school, eventually.
+
+- text: >-
+    The probability that a typo survives proofreading is proportional to how important the reader
+    is.
+
+- text: >-
+    A Bayesian is one who, vaguely expecting a horse and catching a glimpse of a donkey, strongly
+    believes he has seen a mule.
+  by: attributed to Stephen Senn

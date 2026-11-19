@@ -1,0 +1,39 @@
+# ------------------------------------------------------------------
+#  ABOUT PAGE TEXT
+#
+#  Every text field is Markdown. Keep the 2-space indent under each "key: >".
+#  A blank line inside a field starts a new paragraph.
+# ------------------------------------------------------------------
+
+bio: >
+  I am Ishaq Hamza, an Operations Research PhD student at the
+  [Edwardson School of Industrial Engineering](https://engineering.purdue.edu/IE),
+  Purdue University, working with [Dr. Zaiwei Chen](https://sites.google.com/view/zaiweichen/home).
+
+research: >
+  My long-term goal is to advance artificial general intelligence (AGI) through reinforcement
+  learning (RL), extending RL beyond conventional applications and modeling assumptions. I develop
+  and analyze practical algorithms for decision-making in stochastic environments, with a focus on
+  understanding their behavior and performance under realistic assumptions. I aim for theoretical
+  guarantees that provide practical insight and analytical techniques that extend to broader
+  problems in machine learning and decision-making.
+
+# The collapsible "Aside" box. Delete this field to hide the box.
+aside: >
+  I really like to make sense of random stuff. While my work is mostly theoretical, I like to
+  explore applications where decision problems in nuanced, and perhaps noisy, stochastic
+  environments show up naturally. I also love to discuss ideas in a way that blurs the boundary
+  between formal discussion and casual talk.
+
+# Easter eggs ------------------------------------------------------
+# Words in the bio that show a "meaning:" tooltip on hover (first occurrence only).
+name_meanings:
+  Ishaq: laughs
+  Hamza: brave
+
+# The word in the aside that scrambles on hover/click (first occurrence only).
+scramble_word: random
+
+# Text under the photo (desktop / touch screens).
+photo_hint: Click for a glimpse of my philosophy/humor
+photo_hint_touch: Tap for a glimpse of my philosophy/humor

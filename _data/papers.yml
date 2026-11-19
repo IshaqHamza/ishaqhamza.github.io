@@ -1,0 +1,25 @@
+# ------------------------------------------------------------------
+#  PAPERS (Publications page)
+#
+#  Newest first: add new papers at the TOP. Copy a block like this:
+#
+#  - title: Paper title (HTML allowed, e.g. ε<sup>−2</sup>)
+#    authors: "**Ishaq Hamza**, [Coauthor](https://their-site)"   # Markdown; quotes needed (starts with *)
+#    venue: Conference / Workshop / Preprint, Year
+#    links:                       # buttons on the right; delete any you don't need
+#      - label: arXiv
+#        url: https://arxiv.org/abs/...
+#      - label: PDF               # a local file works too, e.g. papers/my-paper.pdf
+#        url: https://...
+# ------------------------------------------------------------------
+
+- title: Achieving ε<sup>−2</sup> Sample Complexity in Single-Loop Actor-Critic
+  authors: "**Ishaq Hamza**, [Zaiwei Chen](https://sites.google.com/view/zaiweichen/home)"
+  venue: MLxOR Workshop, NeurIPS 2026
+  links:
+    - label: MLxOR
+      url: https://openreview.net/forum?id=ALtp3rFOx7
+      description: MLxOR workshop version on OpenReview
+    - label: arXiv
+      url: https://arxiv.org/abs/2605.13639
+      description: arXiv version

@@ -1,0 +1,78 @@
+{%- assign about = site.data.about -%}
+<!-- ============================== ABOUT ============================== -->
+<section class="page active" id="page-about" data-page="about" aria-labelledby="about-title">
+  <h1 id="about-title" class="visually-hidden">About</h1>
+  <div class="about">
+
+    <aside class="sidebar">
+      <div class="portrait-wrap">
+        <button class="portrait" id="photo" type="button" aria-describedby="photo-hint" aria-controls="bubble">
+          <span class="disk" aria-hidden="true"></span>
+          <picture>
+            <source srcset="{{ '/assets/img/portrait.webp' | relative_url }}" type="image/webp">
+            <img src="{{ '/assets/img/portrait.png' | relative_url }}" alt="{{ site.title }}" width="720" height="975">
+          </picture>
+        </button>
+        <span class="photo-hint" id="photo-hint">{{ about.photo_hint }}</span>
+
+        <div class="bubble" id="bubble" role="status" aria-live="polite" hidden>
+          <div class="bubble-head">
+            <span class="bubble-kind"></span>
+            <button class="bubble-close" type="button" aria-label="Close">&times;</button>
+          </div>
+          <p class="bubble-text"></p>
+          <p class="bubble-by"></p>
+          <p class="bubble-meta"></p>
+        </div>
+      </div>
+
+      <ul class="social">
+        {%- for s in site.data.social %}
+        <li><a href="{{ s.url }}" aria-label="{{ s.name | escape }}" title="{{ s.name | escape }}"><svg aria-hidden="true"><use href="#i-{{ s.icon }}"/></svg></a></li>
+        {%- endfor %}
+      </ul>
+    </aside>
+
+    <div class="intro">
+      <section class="block" aria-labelledby="bio-label">
+        <h2 class="label" id="bio-label">Bio</h2>
+        <div id="bio">{{ about.bio | markdownify }}</div>
+      </section>
+
+      <section class="block" aria-labelledby="research-label">
+        <h2 class="label" id="research-label">Research</h2>
+        {{ about.research | markdownify }}
+      </section>
+
+      {%- if about.aside %}
+
+      <section class="aside" id="aside" data-open="false" aria-labelledby="aside-toggle">
+        <button class="aside-toggle" id="aside-toggle" type="button" aria-expanded="false" aria-controls="aside-body">
+          Aside
+          <svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          <span class="aside-hint">click to expand</span>
+        </button>
+        <div class="aside-body" id="aside-body">
+          {{ about.aside | markdownify }}
+        </div>
+      </section>
+      {%- endif %}
+
+      <section class="block" aria-labelledby="news-label">
+        <h2 class="label" id="news-label">News</h2>
+        {%- assign months = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," %}
+        <ul class="news">
+          {%- for item in site.data.news %}
+          {%- assign ym = item.date | split: "-" %}
+          {%- assign m = ym[1] | plus: 0 | minus: 1 %}
+          <li>
+            <time datetime="{{ ym[0] }}-{{ ym[1] }}">{{ months[m] }} {{ ym[0] }}</time>
+            <div>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+          </li>
+          {%- endfor %}
+        </ul>
+      </section>
+    </div>
+
+  </div>
+</section>

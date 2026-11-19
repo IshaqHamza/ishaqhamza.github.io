@@ -1,0 +1,43 @@
+<!-- ============================== PUBLICATIONS ============================== -->
+<section class="page" id="page-publications" data-page="publications" aria-labelledby="pubs-title">
+  <h1 id="pubs-title">Publications</h1>
+
+  <h2>Papers</h2>
+  {%- if site.data.papers.size > 0 %}
+  <ol class="pubs">
+    {%- for p in site.data.papers %}
+    <li class="pub">
+      <div class="pub-head">
+        <span class="pub-title">{{ p.title }}</span>
+        <span class="pub-leader" aria-hidden="true"></span>
+        {% include pills.html links=p.links %}
+      </div>
+      <p class="pub-authors">{{ p.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+      {%- if p.venue %}
+      <p class="pub-venue">{{ p.venue }}</p>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ol>
+  {%- else %}
+  <p class="muted">To be updated.</p>
+  {%- endif %}
+
+  <h2>Presentations</h2>
+  {%- if site.data.presentations.size > 0 %}
+  <ol class="pubs">
+    {%- for t in site.data.presentations %}
+    <li class="pub">
+      <div class="pub-head">
+        <span class="pub-title">{{ t.title }}</span>
+        <span class="pub-leader" aria-hidden="true"></span>
+        {% include pills.html links=t.links %}
+      </div>
+      <p class="pub-venue">{% if t.event %}{{ t.event }}{% if t.date %}, {% endif %}{% endif %}{{ t.date }}</p>
+    </li>
+    {%- endfor %}
+  </ol>
+  {%- else %}
+  <p class="muted">To be updated.</p>
+  {%- endif %}
+</section>

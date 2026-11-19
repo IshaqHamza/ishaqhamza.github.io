@@ -1,0 +1,12 @@
+{%- comment -%}
+  Link buttons for a paper or talk. Usage: {% include pills.html links=item.links %}
+  A url without "://" or "mailto:" is treated as a file in this repo.
+{%- endcomment -%}
+{%- if include.links -%}
+<span class="pub-links">
+  {%- for l in include.links -%}
+  {%- if l.url contains '://' or l.url contains 'mailto:' -%}{%- assign href = l.url -%}{%- else -%}{%- assign href = l.url | prepend: '/' | relative_url -%}{%- endif %}
+  <a class="pill" href="{{ href }}"{% if l.description %} aria-label="{{ l.description | escape }}" title="{{ l.description | escape }}"{% endif %}>{{ l.label }}</a>
+  {%- endfor %}
+</span>
+{%- endif -%}

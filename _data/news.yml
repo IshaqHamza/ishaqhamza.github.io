@@ -1,0 +1,25 @@
+# ------------------------------------------------------------------
+#  NEWS (About page)
+#
+#  Newest first: add new items at the TOP.
+#  date: YYYY-MM   (shown as e.g. "Sep 2026")
+#  text: Markdown. Links: [link text](https://...). Keep the 4-space indent.
+#        [text](#publications) links to the Publications tab.
+# ------------------------------------------------------------------
+
+- date: 2026-09
+  text: >-
+    Our paper [Achieving ε<sup>−2</sup> Sample Complexity in Single-Loop Actor-Critic](#publications),
+    with Dr. Zaiwei Chen, was accepted at the MLxOR workshop at NeurIPS 2026.
+
+- date: 2026-08
+  text: >-
+    Joined the [Edwardson School of Industrial Engineering](https://engineering.purdue.edu/IE)
+    at Purdue as an Operations Research PhD student with
+    [Dr. Zaiwei Chen](https://sites.google.com/view/zaiweichen/home), supported by the
+    four-year Dr. W. Dale and Mrs. Jeanne C. Compton Award.
+
+- date: 2026-06
+  text: >-
+    Graduated from the [Indian Institute of Science](https://iisc.ac.in) with a B.Tech in
+    Mathematics and Computing, ranking 4th in the cohort.

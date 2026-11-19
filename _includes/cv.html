@@ -1,0 +1,19 @@
+{%- assign first = site.cv | first -%}
+<!-- ============================== CV ============================== -->
+<section class="page" id="page-cv" data-page="cv" aria-labelledby="cv-title">
+  <h1 id="cv-title">CV</h1>
+  <div class="cv-bar">
+    <div class="seg" role="tablist" aria-label="CV version">
+      {%- for c in site.cv %}
+      <button type="button" role="tab" id="tab-{{ c.id }}" data-cv="{{ c.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="cv-viewer">{{ c.label }}</button>
+      {%- endfor %}
+    </div>
+    <div class="cv-actions" id="cv-actions">
+      <a id="cv-open" href="{{ first.pdf | prepend: '/' | relative_url }}" target="_blank" rel="noopener">Open PDF</a>
+      <a id="cv-download" href="{{ first.pdf | prepend: '/' | relative_url }}" download>Download</a>
+    </div>
+  </div>
+  <div class="cv-viewer" id="cv-viewer" role="tabpanel" aria-labelledby="tab-{{ first.id }}">
+    <p class="cv-status">Loading the CV…</p>
+  </div>
+</section>

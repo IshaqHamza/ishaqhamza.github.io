@@ -1,0 +1,16 @@
+<!-- ============================== TEACHING ============================== -->
+<section class="page" id="page-teaching" data-page="teaching" aria-labelledby="teaching-title">
+  <h1 id="teaching-title">Teaching</h1>
+  {%- for t in site.data.teaching %}
+  <article class="entry">
+    <div class="entry-head">
+      <h2>{{ t.course }}</h2>
+      <span class="entry-date">{{ t.dates }}</span>
+    </div>
+    <p class="entry-meta">{{ t.role | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+      {%- if t.details %}<br>
+      {{ t.details | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif %}</p>
+    {{ t.description | markdownify }}
+  </article>
+  {%- endfor %}
+</section>
